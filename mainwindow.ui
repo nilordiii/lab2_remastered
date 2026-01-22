@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1162</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_2">
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_3">
+        <item>
+         <widget class="QLabel" name="labelSearch">
+          <property name="font">
+           <font>
+            <pointsize>12</pointsize>
+           </font>
+          </property>
+          <property name="text">
+           <string>Поиск</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QComboBox" name="comboBoxSearchField"/>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_2">
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QLineEdit" name="lineEditSearch"/>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pushButtonSearch">
+            <property name="text">
+             <string>Найти</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButtonReset">
+          <property name="text">
+           <string>Сброс</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QTableView" name="tableViewMain"/>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout_4">
+        <item>
+         <widget class="QPushButton" name="pushButtonAdd">
+          <property name="text">
+           <string>Добавить</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButtonEdit">
+          <property name="text">
+           <string>Изменить</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButtonDelete">
+          <property name="text">
+           <string>Удалить</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButtonRefresh">
+          <property name="text">
+           <string>Обновить</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1162</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuBooks">
+    <property name="title">
+     <string>Книги</string>
+    </property>
+    <addaction name="actionBooksList"/>
+    <addaction name="actionBookAdd"/>
+   </widget>
+   <widget class="QMenu" name="menuReaders">
+    <property name="title">
+     <string>Читатели</string>
+    </property>
+    <addaction name="actionReadersList"/>
+    <addaction name="actionReaderAdd"/>
+   </widget>
+   <widget class="QMenu" name="menuLoans">
+    <property name="title">
+     <string>Выдачи</string>
+    </property>
+    <addaction name="actionLoanIssue"/>
+    <addaction name="actionLoansActive"/>
+    <addaction name="actionLoansAll"/>
+   </widget>
+   <addaction name="menuBooks"/>
+   <addaction name="menuReaders"/>
+   <addaction name="menuLoans"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionBooksList">
+   <property name="text">
+    <string>Список книг</string>
+   </property>
+  </action>
+  <action name="actionBookAdd">
+   <property name="text">
+    <string>Добавить книгу</string>
+   </property>
+  </action>
+  <action name="actionReadersList">
+   <property name="text">
+    <string>Список читателей</string>
+   </property>
+  </action>
+  <action name="actionReaderAdd">
+   <property name="text">
+    <string>Добавить читателя</string>
+   </property>
+  </action>
+  <action name="actionLoanIssue">
+   <property name="text">
+    <string>Выдать книгу</string>
+   </property>
+  </action>
+  <action name="actionLoansActive">
+   <property name="text">
+    <string>Активные выдачи</string>
+   </property>
+  </action>
+  <action name="actionLoansAll">
+   <property name="text">
+    <string>Все выдачи</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
